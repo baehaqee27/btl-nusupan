@@ -15,7 +15,7 @@ export function HeroSection() {
           src="/images/hero.jpeg"
           alt="Teknisi Listrik Profesional"
           fill
-          className="object-cover"
+          className="object-cover object-[25%_center] sm:object-center"
           priority
         />
       </div>
