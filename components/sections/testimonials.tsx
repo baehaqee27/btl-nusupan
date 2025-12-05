@@ -11,6 +11,7 @@ import {
 import { Card, CardContent } from "../ui/card";
 import { Quote, Star } from "lucide-react";
 import { Avatar, AvatarFallback, AvatarImage } from "../ui/avatar";
+import Autoplay from "embla-carousel-autoplay";
 
 const testimonials = [
   {
@@ -62,6 +63,12 @@ const TestimonialsSection = () => {
         </div>
 
         <Carousel
+          plugins={[
+            Autoplay({
+              delay: 3000,
+              stopOnInteraction: false,
+            }),
+          ]}
           opts={{
             align: "start",
             loop: true,
