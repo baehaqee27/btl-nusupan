@@ -40,6 +40,9 @@ export const metadata: Metadata = {
       "Jasa instalasi listrik profesional, pemasangan panel surya (PLTS), penangkal petir, dan perbaikan kelistrikan di Magelang, Yogyakarta, dan sekitarnya.",
     siteName: "BTL Nusupan",
   },
+  verification: {
+    google: "GYjWtf-U9BW-tYr65UUez_7co8WDAKDm4Bt-vwxmbBo",
+  },
 };
 export default function RootLayout({
   children,
